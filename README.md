@@ -15,7 +15,7 @@ This project showcases an interactive sales dashboard built using Power BI.
 - Interactive Filters (Slicers)
 
 ## 📷 Dashboard Preview
-![Dashboard](dashboard_preview.png)
+![Dashboard](dashboard_preview.png.png)
 
 ## 🚀 Key Insights
 - High-performing regions identified
